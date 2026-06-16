@@ -1,2 +1,2 @@
 # IA-PROJECTS
-Collection my NLP, ML, Power BI projects and experments
+Collection of my NLP, ML, Power BI projects.
